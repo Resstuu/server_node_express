@@ -4,7 +4,7 @@ const db = mysql.createConnection({
     host: 'localhost',
     user: 'root',
     password: '',
-    database: 'express_backend'
+    database: 'backend_express'
 })
 
 db.connect((err) => {
